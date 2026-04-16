@@ -1,0 +1,6 @@
+customtkinter==5.2.2
+requests==2.32.3
+beautifulsoup4==4.12.3
+jsbeautifier==1.15.1
+selenium==4.28.1
+webdriver-manager==4.0.2
